@@ -9,7 +9,7 @@ A TypeScript monorepo for building a Next.js web app with a typed API.
 | `packages/ui` | Tailwind CSS design tokens (colors, radii) |
 | `tooling/*` | Shared TypeScript compiler presets (`@repo/typescript-config`) |
 
-The web app uses Tailwind CSS and shadcn/ui on Base UI, with the olive palette and Inter and DM Sans typefaces from supastarter for Next.js. It offers System, Light and Dark color modes, with System as the default.
+The web app uses Tailwind CSS and shadcn/ui on UI SDK (`@ui-sdk/react`), with the olive palette and Inter and DM Sans typefaces from supastarter for Next.js. It offers System, Light and Dark color modes, with System as the default.
 
 See [`docs/architecture.md`](docs/architecture.md) for how the pieces fit together.
 
